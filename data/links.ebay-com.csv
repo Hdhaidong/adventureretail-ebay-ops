@@ -1,0 +1,6 @@
+id,label,url,use,status,note
+ebay-home,eBay 首页,https://www.ebay.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+ebay-search,eBay 搜索（模板）,https://www.ebay.com/sch/i.html?_nkw={keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+ebay-seller,eBay 卖家中心,https://www.ebay.com/sell,入驻/卖家,candidate,需人工核实（2026-12-15 生成）
+ebay-help,eBay 卖家帮助,https://pages.ebay.com/seller-center/,规则/帮助,candidate,需人工核实（2026-12-15 生成）
+ebay-ads,eBay Ads / Promoted Listings,https://ads.ebay.com/,广告,candidate,需人工核实（2026-12-15 生成）
